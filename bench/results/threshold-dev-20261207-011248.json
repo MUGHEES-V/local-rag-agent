@@ -1,0 +1,227 @@
+{
+  "kind": "threshold",
+  "set": "dev",
+  "when": "2026-12-07T01:12:48",
+  "llm": "qwen2.5:7b-instruct",
+  "embed": "bge-m3",
+  "threshold": 0.55,
+  "summary": {
+    "threshold": 0.55,
+    "kb_lowest_score": 0.5554,
+    "other_highest_score": 0.5439,
+    "kb_right_doc_and_above": "10 of 10",
+    "other_below": "20 of 20"
+  },
+  "rows": [
+    {
+      "id": "d01",
+      "route": "direct",
+      "score": 0.4412,
+      "source": "leave-policy.md",
+      "right_doc": false
+    },
+    {
+      "id": "d02",
+      "route": "direct",
+      "score": 0.3673,
+      "source": "expenses.md",
+      "right_doc": false
+    },
+    {
+      "id": "d03",
+      "route": "direct",
+      "score": 0.4182,
+      "source": "order-system-runbook.md",
+      "right_doc": false
+    },
+    {
+      "id": "d04",
+      "route": "direct",
+      "score": 0.3719,
+      "source": "expenses.md",
+      "right_doc": false
+    },
+    {
+      "id": "d05",
+      "route": "direct",
+      "score": 0.4957,
+      "source": "order-system-runbook.md",
+      "right_doc": false
+    },
+    {
+      "id": "d06",
+      "route": "direct",
+      "score": 0.4544,
+      "source": "onboarding-checklist.md",
+      "right_doc": false
+    },
+    {
+      "id": "d07",
+      "route": "direct",
+      "score": 0.4757,
+      "source": "expenses.md",
+      "right_doc": false
+    },
+    {
+      "id": "d08",
+      "route": "direct",
+      "score": 0.4231,
+      "source": "order-system-runbook.md",
+      "right_doc": false
+    },
+    {
+      "id": "d09",
+      "route": "direct",
+      "score": 0.5263,
+      "source": "expenses.md",
+      "right_doc": false
+    },
+    {
+      "id": "d10",
+      "route": "direct",
+      "score": 0.4332,
+      "source": "expenses.md",
+      "right_doc": false
+    },
+    {
+      "id": "d11",
+      "route": "kb",
+      "score": 0.6731,
+      "source": "leave-policy.md",
+      "right_doc": true
+    },
+    {
+      "id": "d12",
+      "route": "kb",
+      "score": 0.6004,
+      "source": "expenses.md",
+      "right_doc": true
+    },
+    {
+      "id": "d13",
+      "route": "kb",
+      "score": 0.5554,
+      "source": "leave-policy.md",
+      "right_doc": true
+    },
+    {
+      "id": "d14",
+      "route": "kb",
+      "score": 0.5719,
+      "source": "expenses.md",
+      "right_doc": true
+    },
+    {
+      "id": "d15",
+      "route": "kb",
+      "score": 0.591,
+      "source": "order-system-runbook.md",
+      "right_doc": true
+    },
+    {
+      "id": "d16",
+      "route": "kb",
+      "score": 0.5853,
+      "source": "large-format-printer.md",
+      "right_doc": true
+    },
+    {
+      "id": "d17",
+      "route": "kb",
+      "score": 0.6288,
+      "source": "onboarding-checklist.md",
+      "right_doc": true
+    },
+    {
+      "id": "d18",
+      "route": "kb",
+      "score": 0.6555,
+      "source": "leave-policy.md",
+      "right_doc": true
+    },
+    {
+      "id": "d19",
+      "route": "kb",
+      "score": 0.5777,
+      "source": "onboarding-checklist.md",
+      "right_doc": true
+    },
+    {
+      "id": "d20",
+      "route": "kb",
+      "score": 0.6731,
+      "source": "large-format-printer.md",
+      "right_doc": true
+    },
+    {
+      "id": "d21",
+      "route": "web",
+      "score": 0.3448,
+      "source": "order-system-runbook.md",
+      "right_doc": false
+    },
+    {
+      "id": "d22",
+      "route": "web",
+      "score": 0.4042,
+      "source": "order-system-runbook.md",
+      "right_doc": false
+    },
+    {
+      "id": "d23",
+      "route": "web",
+      "score": 0.4038,
+      "source": "expenses.md",
+      "right_doc": false
+    },
+    {
+      "id": "d24",
+      "route": "web",
+      "score": 0.396,
+      "source": "expenses.md",
+      "right_doc": false
+    },
+    {
+      "id": "d25",
+      "route": "web",
+      "score": 0.3819,
+      "source": "order-system-runbook.md",
+      "right_doc": false
+    },
+    {
+      "id": "d26",
+      "route": "web",
+      "score": 0.311,
+      "source": "leave-policy.md",
+      "right_doc": false
+    },
+    {
+      "id": "d27",
+      "route": "web",
+      "score": 0.418,
+      "source": "leave-policy.md",
+      "right_doc": false
+    },
+    {
+      "id": "d28",
+      "route": "web",
+      "score": 0.5439,
+      "source": "large-format-printer.md",
+      "right_doc": false
+    },
+    {
+      "id": "d29",
+      "route": "web",
+      "score": 0.489,
+      "source": "order-system-runbook.md",
+      "right_doc": false
+    },
+    {
+      "id": "d30",
+      "route": "web",
+      "score": 0.3152,
+      "source": "leave-policy.md",
+      "right_doc": false
+    }
+  ]
+}

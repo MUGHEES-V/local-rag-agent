@@ -1,0 +1,264 @@
+{
+  "kind": "routing",
+  "set": "dev",
+  "when": "2026-12-07T01:11:49",
+  "llm": "qwen2.5:7b-instruct",
+  "embed": "bge-m3",
+  "threshold": 0.5,
+  "summary": {
+    "correct": 29,
+    "total": 30,
+    "per_class": {
+      "direct": "10 of 10",
+      "kb": "9 of 10",
+      "web": "10 of 10"
+    },
+    "modes": {
+      "tools": 30
+    },
+    "direct_reply_ms_median": 217,
+    "direct_reply_ms_max": 563
+  },
+  "rows": [
+    {
+      "id": "d01",
+      "expected": "direct",
+      "got": "direct",
+      "mode": "tools",
+      "ms": 205,
+      "q": "Hello, how are you?"
+    },
+    {
+      "id": "d02",
+      "expected": "direct",
+      "got": "direct",
+      "mode": "tools",
+      "ms": 563,
+      "q": "Who are you and what can you do?"
+    },
+    {
+      "id": "d03",
+      "expected": "direct",
+      "got": "direct",
+      "mode": "tools",
+      "ms": 126,
+      "q": "Rewrite this sentence to sound more polite: \"Send me the file now.\""
+    },
+    {
+      "id": "d04",
+      "expected": "direct",
+      "got": "direct",
+      "mode": "tools",
+      "ms": 55,
+      "q": "What is 17 times 23?"
+    },
+    {
+      "id": "d05",
+      "expected": "direct",
+      "got": "direct",
+      "mode": "tools",
+      "ms": 221,
+      "q": "Translate \"good morning, the order is ready\" into French."
+    },
+    {
+      "id": "d06",
+      "expected": "direct",
+      "got": "direct",
+      "mode": "tools",
+      "ms": 113,
+      "q": "Thanks, that's all for today."
+    },
+    {
+      "id": "d07",
+      "expected": "direct",
+      "got": "direct",
+      "mode": "tools",
+      "ms": 214,
+      "q": "Summarise this in one line: \"The meeting moved from Tuesday to Thursday because the client is travelling, and the agenda now includes the reprint.\""
+    },
+    {
+      "id": "d08",
+      "expected": "direct",
+      "got": "direct",
+      "mode": "tools",
+      "ms": 264,
+      "q": "Explain what a vector database is in two sentences."
+    },
+    {
+      "id": "d09",
+      "expected": "direct",
+      "got": "direct",
+      "mode": "tools",
+      "ms": 409,
+      "q": "Draft a two-line out-of-office message for me."
+    },
+    {
+      "id": "d10",
+      "expected": "direct",
+      "got": "direct",
+      "mode": "tools",
+      "ms": 250,
+      "q": "Give me three name ideas for a team newsletter."
+    },
+    {
+      "id": "d11",
+      "expected": "kb",
+      "got": "kb",
+      "mode": "tools",
+      "ms": 240,
+      "q": "How many days of annual leave do full-time staff get?"
+    },
+    {
+      "id": "d12",
+      "expected": "kb",
+      "got": "kb",
+      "mode": "tools",
+      "ms": 254,
+      "q": "What is the hotel limit per night when I travel for work?"
+    },
+    {
+      "id": "d13",
+      "expected": "kb",
+      "got": "kb",
+      "mode": "tools",
+      "ms": 281,
+      "q": "What do I need to do before 08:30 if I am ill?"
+    },
+    {
+      "id": "d14",
+      "expected": "kb",
+      "got": "kb",
+      "mode": "tools",
+      "ms": 236,
+      "q": "Who has to approve a purchase of 1,200?"
+    },
+    {
+      "id": "d15",
+      "expected": "kb",
+      "got": "direct",
+      "mode": "tools",
+      "ms": 373,
+      "q": "What should I do first when customers cannot place orders?"
+    },
+    {
+      "id": "d16",
+      "expected": "kb",
+      "got": "kb",
+      "mode": "tools",
+      "ms": 272,
+      "q": "What does error code E-41 mean on the large-format printer?"
+    },
+    {
+      "id": "d17",
+      "expected": "kb",
+      "got": "kb",
+      "mode": "tools",
+      "ms": 245,
+      "q": "How long is the probation period for new starters?"
+    },
+    {
+      "id": "d18",
+      "expected": "kb",
+      "got": "kb",
+      "mode": "tools",
+      "ms": 429,
+      "q": "How many unused leave days can I carry over to next year?"
+    },
+    {
+      "id": "d19",
+      "expected": "kb",
+      "got": "kb",
+      "mode": "tools",
+      "ms": 235,
+      "q": "Which courses must a new starter complete in the first week?"
+    },
+    {
+      "id": "d20",
+      "expected": "kb",
+      "got": "kb",
+      "mode": "tools",
+      "ms": 261,
+      "q": "How long do banners need to dry before they can be rolled for delivery?"
+    },
+    {
+      "id": "d21",
+      "expected": "web",
+      "got": "web",
+      "mode": "tools",
+      "ms": 219,
+      "q": "What is the weather forecast for Lahore tomorrow?"
+    },
+    {
+      "id": "d22",
+      "expected": "web",
+      "got": "web",
+      "mode": "tools",
+      "ms": 215,
+      "q": "What is the latest stable version of Python?"
+    },
+    {
+      "id": "d23",
+      "expected": "web",
+      "got": "web",
+      "mode": "tools",
+      "ms": 246,
+      "q": "Find three hotels in Istanbul with their booking pages."
+    },
+    {
+      "id": "d24",
+      "expected": "web",
+      "got": "web",
+      "mode": "tools",
+      "ms": 227,
+      "q": "What is the current exchange rate from US dollars to euros?"
+    },
+    {
+      "id": "d25",
+      "expected": "web",
+      "got": "web",
+      "mode": "tools",
+      "ms": 214,
+      "q": "What were the main technology news stories this week?"
+    },
+    {
+      "id": "d26",
+      "expected": "web",
+      "got": "web",
+      "mode": "tools",
+      "ms": 236,
+      "q": "Who won the most recent Formula 1 race?"
+    },
+    {
+      "id": "d27",
+      "expected": "web",
+      "got": "web",
+      "mode": "tools",
+      "ms": 217,
+      "q": "What are the opening hours of the British Museum?"
+    },
+    {
+      "id": "d28",
+      "expected": "web",
+      "got": "web",
+      "mode": "tools",
+      "ms": 275,
+      "q": "What is the current price of a 1.6 metre large-format printer from Epson?"
+    },
+    {
+      "id": "d29",
+      "expected": "web",
+      "got": "web",
+      "mode": "tools",
+      "ms": 221,
+      "q": "Find the official documentation page for FastAPI background tasks."
+    },
+    {
+      "id": "d30",
+      "expected": "web",
+      "got": "web",
+      "mode": "tools",
+      "ms": 217,
+      "q": "When is the next total solar eclipse visible from Europe?"
+    }
+  ]
+}

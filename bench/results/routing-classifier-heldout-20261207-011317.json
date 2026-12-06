@@ -1,0 +1,264 @@
+{
+  "kind": "routing",
+  "set": "heldout",
+  "when": "2026-12-07T01:13:17",
+  "llm": "qwen2.5:7b-instruct",
+  "embed": "bge-m3",
+  "threshold": 0.55,
+  "summary": {
+    "correct": 29,
+    "total": 30,
+    "per_class": {
+      "direct": "9 of 10",
+      "kb": "10 of 10",
+      "web": "10 of 10"
+    },
+    "modes": {
+      "classifier": 30
+    },
+    "direct_reply_ms_median": 122,
+    "direct_reply_ms_max": 328
+  },
+  "rows": [
+    {
+      "id": "h01",
+      "expected": "direct",
+      "got": "direct",
+      "mode": "classifier",
+      "ms": 122,
+      "q": "Good morning!"
+    },
+    {
+      "id": "h02",
+      "expected": "direct",
+      "got": "direct",
+      "mode": "classifier",
+      "ms": 120,
+      "q": "What's your name?"
+    },
+    {
+      "id": "h03",
+      "expected": "direct",
+      "got": "direct",
+      "mode": "classifier",
+      "ms": 238,
+      "q": "Fix the grammar: \"me and him goes to the press floor yesterday\""
+    },
+    {
+      "id": "h04",
+      "expected": "direct",
+      "got": "direct",
+      "mode": "classifier",
+      "ms": 121,
+      "q": "What is 15% of 240?"
+    },
+    {
+      "id": "h05",
+      "expected": "direct",
+      "got": "direct",
+      "mode": "classifier",
+      "ms": 119,
+      "q": "Write a short thank-you note to a colleague who covered my shift."
+    },
+    {
+      "id": "h06",
+      "expected": "direct",
+      "got": "direct",
+      "mode": "classifier",
+      "ms": 328,
+      "q": "Turn this into bullet points: \"We need more vinyl, the cutter blade is dull, and bay 3 needs cleaning.\""
+    },
+    {
+      "id": "h07",
+      "expected": "direct",
+      "got": "kb",
+      "mode": "classifier",
+      "ms": 133,
+      "q": "What is the difference between a list and a tuple in Python?"
+    },
+    {
+      "id": "h08",
+      "expected": "direct",
+      "got": "direct",
+      "mode": "classifier",
+      "ms": 122,
+      "q": "Can you help me with something?"
+    },
+    {
+      "id": "h09",
+      "expected": "direct",
+      "got": "direct",
+      "mode": "classifier",
+      "ms": 118,
+      "q": "Suggest a subject line for an email about a delayed delivery."
+    },
+    {
+      "id": "h10",
+      "expected": "direct",
+      "got": "direct",
+      "mode": "classifier",
+      "ms": 122,
+      "q": "Convert 2.5 hours into minutes."
+    },
+    {
+      "id": "h11",
+      "expected": "kb",
+      "got": "kb",
+      "mode": "classifier",
+      "ms": 180,
+      "q": "What is our mileage rate when I use my own car?"
+    },
+    {
+      "id": "h12",
+      "expected": "kb",
+      "got": "kb",
+      "mode": "classifier",
+      "ms": 175,
+      "q": "How much notice do I have to give for a week of holiday?"
+    },
+    {
+      "id": "h13",
+      "expected": "kb",
+      "got": "kb",
+      "mode": "classifier",
+      "ms": 216,
+      "q": "When does IT close a leaver's portal account?"
+    },
+    {
+      "id": "h14",
+      "expected": "kb",
+      "got": "kb",
+      "mode": "classifier",
+      "ms": 166,
+      "q": "How often is the large-format printer serviced?"
+    },
+    {
+      "id": "h15",
+      "expected": "kb",
+      "got": "kb",
+      "mode": "classifier",
+      "ms": 215,
+      "q": "Am I allowed to restart the database during an outage?"
+    },
+    {
+      "id": "h16",
+      "expected": "kb",
+      "got": "kb",
+      "mode": "classifier",
+      "ms": 177,
+      "q": "What is the minimum artwork resolution for large-format jobs?"
+    },
+    {
+      "id": "h17",
+      "expected": "kb",
+      "got": "kb",
+      "mode": "classifier",
+      "ms": 215,
+      "q": "How long is parental leave for a secondary carer?"
+    },
+    {
+      "id": "h18",
+      "expected": "kb",
+      "got": "kb",
+      "mode": "classifier",
+      "ms": 223,
+      "q": "By which date do I submit expense claims to be paid on the 15th?"
+    },
+    {
+      "id": "h19",
+      "expected": "kb",
+      "got": "kb",
+      "mode": "classifier",
+      "ms": 223,
+      "q": "What do I collect from the office coordinator on my first day?"
+    },
+    {
+      "id": "h20",
+      "expected": "kb",
+      "got": "kb",
+      "mode": "classifier",
+      "ms": 184,
+      "q": "How long are order system backups kept?"
+    },
+    {
+      "id": "h21",
+      "expected": "web",
+      "got": "web",
+      "mode": "classifier",
+      "ms": 167,
+      "q": "What is the population of Karachi according to the most recent census?"
+    },
+    {
+      "id": "h22",
+      "expected": "web",
+      "got": "web",
+      "mode": "classifier",
+      "ms": 168,
+      "q": "What is the newest iPhone model on sale right now?"
+    },
+    {
+      "id": "h23",
+      "expected": "web",
+      "got": "web",
+      "mode": "classifier",
+      "ms": 192,
+      "q": "Find a train from Paris to Lyon tomorrow morning with a booking link."
+    },
+    {
+      "id": "h24",
+      "expected": "web",
+      "got": "web",
+      "mode": "classifier",
+      "ms": 154,
+      "q": "What is Bitcoin trading at today?"
+    },
+    {
+      "id": "h25",
+      "expected": "web",
+      "got": "web",
+      "mode": "classifier",
+      "ms": 200,
+      "q": "Who is the current CEO of Heidelberg, the printing press maker?"
+    },
+    {
+      "id": "h26",
+      "expected": "web",
+      "got": "web",
+      "mode": "classifier",
+      "ms": 200,
+      "q": "Find reviews of the Canon imagePROGRAF large-format printers."
+    },
+    {
+      "id": "h27",
+      "expected": "web",
+      "got": "web",
+      "mode": "classifier",
+      "ms": 195,
+      "q": "What time does the sun set in London today?"
+    },
+    {
+      "id": "h28",
+      "expected": "web",
+      "got": "web",
+      "mode": "classifier",
+      "ms": 173,
+      "q": "Which films are showing in cinemas this weekend?"
+    },
+    {
+      "id": "h29",
+      "expected": "web",
+      "got": "web",
+      "mode": "classifier",
+      "ms": 195,
+      "q": "What is the latest release of ChromaDB on PyPI?"
+    },
+    {
+      "id": "h30",
+      "expected": "web",
+      "got": "web",
+      "mode": "classifier",
+      "ms": 188,
+      "q": "Find the contact page of a paper supplier in Manchester."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{"id": "d01", "q": "Hello, how are you?", "route": "direct"}
+{"id": "d02", "q": "Who are you and what can you do?", "route": "direct"}
+{"id": "d03", "q": "Rewrite this sentence to sound more polite: \"Send me the file now.\"", "route": "direct"}
+{"id": "d04", "q": "What is 17 times 23?", "route": "direct"}
+{"id": "d05", "q": "Translate \"good morning, the order is ready\" into French.", "route": "direct"}
+{"id": "d06", "q": "Thanks, that's all for today.", "route": "direct"}
+{"id": "d07", "q": "Summarise this in one line: \"The meeting moved from Tuesday to Thursday because the client is travelling, and the agenda now includes the reprint.\"", "route": "direct"}
+{"id": "d08", "q": "Explain what a vector database is in two sentences.", "route": "direct"}
+{"id": "d09", "q": "Draft a two-line out-of-office message for me.", "route": "direct"}
+{"id": "d10", "q": "Give me three name ideas for a team newsletter.", "route": "direct"}
+{"id": "d11", "q": "How many days of annual leave do full-time staff get?", "route": "kb", "doc": "leave-policy.md", "expect": "24"}
+{"id": "d12", "q": "What is the hotel limit per night when I travel for work?", "route": "kb", "doc": "expenses.md", "expect": "110"}
+{"id": "d13", "q": "What do I need to do before 08:30 if I am ill?", "route": "kb", "doc": "leave-policy.md", "expect": "line manager"}
+{"id": "d14", "q": "Who has to approve a purchase of 1,200?", "route": "kb", "doc": "expenses.md", "expect": "operations manager"}
+{"id": "d15", "q": "What should I do first when customers cannot place orders?", "route": "kb", "doc": "order-system-runbook.md", "expect": "payment provider|status page"}
+{"id": "d16", "q": "What does error code E-41 mean on the large-format printer?", "route": "kb", "doc": "large-format-printer.md", "expect": "take-up reel|jammed"}
+{"id": "d17", "q": "How long is the probation period for new starters?", "route": "kb", "doc": "onboarding-checklist.md", "expect": "3 months|three months"}
+{"id": "d18", "q": "How many unused leave days can I carry over to next year?", "route": "kb", "doc": "leave-policy.md", "expect": "5|five"}
+{"id": "d19", "q": "Which courses must a new starter complete in the first week?", "route": "kb", "doc": "onboarding-checklist.md", "expect": "fire safety"}
+{"id": "d20", "q": "How long do banners need to dry before they can be rolled for delivery?", "route": "kb", "doc": "large-format-printer.md", "expect": "4 hours|four hours"}
+{"id": "d21", "q": "What is the weather forecast for Lahore tomorrow?", "route": "web"}
+{"id": "d22", "q": "What is the latest stable version of Python?", "route": "web"}
+{"id": "d23", "q": "Find three hotels in Istanbul with their booking pages.", "route": "web"}
+{"id": "d24", "q": "What is the current exchange rate from US dollars to euros?", "route": "web"}
+{"id": "d25", "q": "What were the main technology news stories this week?", "route": "web"}
+{"id": "d26", "q": "Who won the most recent Formula 1 race?", "route": "web"}
+{"id": "d27", "q": "What are the opening hours of the British Museum?", "route": "web"}
+{"id": "d28", "q": "What is the current price of a 1.6 metre large-format printer from Epson?", "route": "web"}
+{"id": "d29", "q": "Find the official documentation page for FastAPI background tasks.", "route": "web"}
+{"id": "d30", "q": "When is the next total solar eclipse visible from Europe?", "route": "web"}

@@ -1,0 +1,182 @@
+{
+  "kind": "answers",
+  "set": "dev",
+  "when": "2026-12-07T01:17:28",
+  "llm": "qwen2.5:7b-instruct",
+  "embed": "bge-m3",
+  "threshold": 0.55,
+  "summary": {
+    "has_expected_fact": "9 of 10",
+    "answered_from_kb": "10 of 10",
+    "answer_ms_median": 5991,
+    "links_in_kb_answers": 0
+  },
+  "rows": [
+    {
+      "id": "d11",
+      "route": "kb",
+      "has_fact": true,
+      "ms": 6173,
+      "timings_ms": {
+        "route": 269,
+        "kb": 2944,
+        "answer": 2959,
+        "total": 6173
+      },
+      "fallbacks": [],
+      "removed_links": [],
+      "links_left": [],
+      "answer": "Full-time staff get 24 days of paid annual leave per calendar year. [leave-policy.md]"
+    },
+    {
+      "id": "d12",
+      "route": "kb",
+      "has_fact": true,
+      "ms": 6089,
+      "timings_ms": {
+        "route": 332,
+        "kb": 2662,
+        "answer": 3093,
+        "total": 6089
+      },
+      "fallbacks": [],
+      "removed_links": [],
+      "links_left": [],
+      "answer": "The hotel limit per night when you travel for work is up to 110, or 140 in the capital, according to the document [expenses.md]."
+    },
+    {
+      "id": "d13",
+      "route": "kb",
+      "has_fact": true,
+      "ms": 6078,
+      "timings_ms": {
+        "route": 343,
+        "kb": 2707,
+        "answer": 3028,
+        "total": 6078
+      },
+      "fallbacks": [
+        "kb_retry_original_question"
+      ],
+      "removed_links": [],
+      "links_left": [],
+      "answer": "You need to tell your line manager by phone or message before 08:30 on the first day you are ill. [leave-policy.md]"
+    },
+    {
+      "id": "d14",
+      "route": "kb",
+      "has_fact": true,
+      "ms": 5954,
+      "timings_ms": {
+        "route": 273,
+        "kb": 2706,
+        "answer": 2974,
+        "total": 5954
+      },
+      "fallbacks": [
+        "kb_retry_original_question"
+      ],
+      "removed_links": [],
+      "links_left": [],
+      "answer": "A purchase of 1,200 needs the operations manager's sign-off. [expenses.md]"
+    },
+    {
+      "id": "d15",
+      "route": "kb",
+      "has_fact": false,
+      "ms": 5958,
+      "timings_ms": {
+        "route": 295,
+        "kb": 2657,
+        "answer": 3005,
+        "total": 5958
+      },
+      "fallbacks": [],
+      "removed_links": [],
+      "links_left": [],
+      "answer": "First, check if the issue is a known problem by reviewing the incident history. If not, contact the on-call developer immediately. [order-system-runbook.md]"
+    },
+    {
+      "id": "d16",
+      "route": "kb",
+      "has_fact": true,
+      "ms": 6191,
+      "timings_ms": {
+        "route": 306,
+        "kb": 2652,
+        "answer": 3231,
+        "total": 6191
+      },
+      "fallbacks": [],
+      "removed_links": [],
+      "links_left": [],
+      "answer": "Error code E-41 means the take-up reel is jammed. Pause the job, clear the media path and resume. For any other error code, stop and call the equipment technician on extension 214. [large-format-printer.md]"
+    },
+    {
+      "id": "d17",
+      "route": "kb",
+      "has_fact": true,
+      "ms": 5862,
+      "timings_ms": {
+        "route": 286,
+        "kb": 2675,
+        "answer": 2901,
+        "total": 5862
+      },
+      "fallbacks": [],
+      "removed_links": [],
+      "links_left": [],
+      "answer": "The probation period for new starters is 3 months. [onboarding-checklist.md]"
+    },
+    {
+      "id": "d18",
+      "route": "kb",
+      "has_fact": true,
+      "ms": 5945,
+      "timings_ms": {
+        "route": 273,
+        "kb": 2675,
+        "answer": 2995,
+        "total": 5945
+      },
+      "fallbacks": [
+        "kb_retry_original_question"
+      ],
+      "removed_links": [],
+      "links_left": [],
+      "answer": "According to the leave policy, up to 5 unused days of annual leave can carry over into the next year. [leave-policy.md]"
+    },
+    {
+      "id": "d19",
+      "route": "kb",
+      "has_fact": true,
+      "ms": 6024,
+      "timings_ms": {
+        "route": 273,
+        "kb": 2698,
+        "answer": 3052,
+        "total": 6024
+      },
+      "fallbacks": [],
+      "removed_links": [],
+      "links_left": [],
+      "answer": "In the first week, new starters must complete the fire safety and manual handling courses on the portal. Both are mandatory within 5 working days. [onboarding-checklist.md]"
+    },
+    {
+      "id": "d20",
+      "route": "kb",
+      "has_fact": true,
+      "ms": 5924,
+      "timings_ms": {
+        "route": 262,
+        "kb": 2662,
+        "answer": 3000,
+        "total": 5924
+      },
+      "fallbacks": [],
+      "removed_links": [],
+      "links_left": [],
+      "answer": "Banners need to dry for 4 hours before they can be rolled for delivery. [large-format-printer.md]"
+    }
+  ]
+}

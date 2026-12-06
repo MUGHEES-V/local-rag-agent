@@ -1,0 +1,19 @@
+# Not built or run yet: Docker was not installed on the machine this was written on.
+# Ollama runs on the host, because it needs the GPU.
+services:
+  agent:
+    build: .
+    ports: ["8000:8000"]
+    environment:
+      RAG_OLLAMA_URL: http://host.docker.internal:11434
+      RAG_CHROMA_PATH: /app/data/chroma
+      # RAG_SEARXNG_URL: http://searxng:8080
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - ./data:/app/data
+
+  # Optional. SearXNG needs "json" added to search.formats in its settings.yml.
+  # searxng:
+  #   image: searxng/searxng:latest
+  #   ports: ["8080:8080"]

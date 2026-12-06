@@ -1,0 +1,30 @@
+{"id": "h01", "q": "Good morning!", "route": "direct"}
+{"id": "h02", "q": "What's your name?", "route": "direct"}
+{"id": "h03", "q": "Fix the grammar: \"me and him goes to the press floor yesterday\"", "route": "direct"}
+{"id": "h04", "q": "What is 15% of 240?", "route": "direct"}
+{"id": "h05", "q": "Write a short thank-you note to a colleague who covered my shift.", "route": "direct"}
+{"id": "h06", "q": "Turn this into bullet points: \"We need more vinyl, the cutter blade is dull, and bay 3 needs cleaning.\"", "route": "direct"}
+{"id": "h07", "q": "What is the difference between a list and a tuple in Python?", "route": "direct"}
+{"id": "h08", "q": "Can you help me with something?", "route": "direct"}
+{"id": "h09", "q": "Suggest a subject line for an email about a delayed delivery.", "route": "direct"}
+{"id": "h10", "q": "Convert 2.5 hours into minutes.", "route": "direct"}
+{"id": "h11", "q": "What is our mileage rate when I use my own car?", "route": "kb", "doc": "expenses.md", "expect": "0\\.42"}
+{"id": "h12", "q": "How much notice do I have to give for a week of holiday?", "route": "kb", "doc": "leave-policy.md", "expect": "10 working days|ten working days"}
+{"id": "h13", "q": "When does IT close a leaver's portal account?", "route": "kb", "doc": "onboarding-checklist.md", "expect": "18:00|6 ?pm"}
+{"id": "h14", "q": "How often is the large-format printer serviced?", "route": "kb", "doc": "large-format-printer.md", "expect": "first Monday|month"}
+{"id": "h15", "q": "Am I allowed to restart the database during an outage?", "route": "kb", "doc": "order-system-runbook.md", "expect": "on-call"}
+{"id": "h16", "q": "What is the minimum artwork resolution for large-format jobs?", "route": "kb", "doc": "large-format-printer.md", "expect": "100 ?dpi"}
+{"id": "h17", "q": "How long is parental leave for a secondary carer?", "route": "kb", "doc": "leave-policy.md", "expect": "4 weeks|four weeks"}
+{"id": "h18", "q": "By which date do I submit expense claims to be paid on the 15th?", "route": "kb", "doc": "expenses.md", "expect": "5th|fifth"}
+{"id": "h19", "q": "What do I collect from the office coordinator on my first day?", "route": "kb", "doc": "onboarding-checklist.md", "expect": "fob"}
+{"id": "h20", "q": "How long are order system backups kept?", "route": "kb", "doc": "order-system-runbook.md", "expect": "30 days|thirty days"}
+{"id": "h21", "q": "What is the population of Karachi according to the most recent census?", "route": "web"}
+{"id": "h22", "q": "What is the newest iPhone model on sale right now?", "route": "web"}
+{"id": "h23", "q": "Find a train from Paris to Lyon tomorrow morning with a booking link.", "route": "web"}
+{"id": "h24", "q": "What is Bitcoin trading at today?", "route": "web"}
+{"id": "h25", "q": "Who is the current CEO of Heidelberg, the printing press maker?", "route": "web"}
+{"id": "h26", "q": "Find reviews of the Canon imagePROGRAF large-format printers.", "route": "web"}
+{"id": "h27", "q": "What time does the sun set in London today?", "route": "web"}
+{"id": "h28", "q": "Which films are showing in cinemas this weekend?", "route": "web"}
+{"id": "h29", "q": "What is the latest release of ChromaDB on PyPI?", "route": "web"}
+{"id": "h30", "q": "Find the contact page of a paper supplier in Manchester.", "route": "web"}

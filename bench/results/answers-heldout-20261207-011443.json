@@ -1,0 +1,129 @@
+{
+  "kind": "answers",
+  "set": "heldout",
+  "when": "2026-12-07T01:14:43",
+  "llm": "qwen2.5:7b-instruct",
+  "embed": "bge-m3",
+  "threshold": 0.55,
+  "summary": {
+    "has_expected_fact": "7 of 10",
+    "answered_from_kb": "7 of 10",
+    "answer_ms_median": 6040,
+    "links_left_in_answers": 4
+  },
+  "rows": [
+    {
+      "id": "h11",
+      "route": "web",
+      "has_fact": false,
+      "ms": 10000,
+      "fallbacks": [
+        "kb_empty"
+      ],
+      "removed_links": [],
+      "links_left": [
+        "https://www.mileagewise.com/mileage-tax-deduction/irs-standard-mileage-rates/)"
+      ],
+      "answer": "The mileage rate when using your own car for business purposes is 72.5 cents per mile for January to June 2026, and 76 cents per mile from July 2026. [IRS Mileage Rates 2026: 72.5 and 76 Cents per Mile](https://www.mileagewise.com/mileage-tax-deduction/irs-standard-mileage-rates/)"
+    },
+    {
+      "id": "h12",
+      "route": "web",
+      "has_fact": false,
+      "ms": 10609,
+      "fallbacks": [
+        "kb_empty"
+      ],
+      "removed_links": [],
+      "links_left": [
+        "https://statutorypay.co.uk/en/booking-holiday-notice/),"
+      ],
+      "answer": "According to the document [Holiday Notice Period 2026: Booking, Refusal and Shutdowns](https://statutorypay.co.uk/en/booking-holiday-notice/), you need to give 11 days' notice for a week of holiday."
+    },
+    {
+      "id": "h13",
+      "route": "kb",
+      "has_fact": true,
+      "ms": 5809,
+      "fallbacks": [],
+      "removed_links": [],
+      "links_left": [],
+      "answer": "IT closes the leaver's portal account at 18:00 on the last day of their employment. [onboarding-checklist.md]"
+    },
+    {
+      "id": "h14",
+      "route": "kb",
+      "has_fact": true,
+      "ms": 5724,
+      "fallbacks": [],
+      "removed_links": [],
+      "links_left": [],
+      "answer": "The large-format printer is serviced on the first Monday of each month. [large-format-printer.md]"
+    },
+    {
+      "id": "h15",
+      "route": "web",
+      "has_fact": false,
+      "ms": 16062,
+      "fallbacks": [
+        "kb_empty"
+      ],
+      "removed_links": [],
+      "links_left": [
+        "https://docs.oracle.com/en/database/oracle/oracle-database/26/racad/administering-database-instances-and-cluster-databases/reducing-downtime-during-database-and-instance-outages.html)",
+        "https://learn.microsoft.com/en-us/azure/azure-sql/database/restart-database?view=azuresql)"
+      ],
+      "answer": "Restarting a database during an outage depends on the specific circumstances and the type of database system you are using. Here are some relevant points:\n\n- For Oracle RAC databases, an outage of a single instance does not affect database availability. The system can automatically restart and transition user sessions to another instance.\n- For Azure SQL Database, restarting is designed to resolve transient issues and causes a brief interruption in service.\n- For Amazon RDS, rebooting can be used to apply configuration changes or resolve minor issues without a full restart.\n\nCheck the specific documentation for your database system for detailed instructions. [Reducing Downtime During Database and Instance Outages](https://docs.oracle.com/en/database/oracle/oracle-database/26/racad/administering-database-instances-and-cluster-databases/reducing-downtime-during-database-and-instance-outages.html) and [Restart a Database or Elastic Pool - Azure SQL Database](https://learn.microsoft.com/en-us/azure/azure-sql/database/restart-database?view=azuresql) provide more detailed information."
+    },
+    {
+      "id": "h16",
+      "route": "kb",
+      "has_fact": true,
+      "ms": 5778,
+      "fallbacks": [],
+      "removed_links": [],
+      "links_left": [],
+      "answer": "The minimum artwork resolution for large-format jobs is at least 100 dpi at final size. [large-format-printer.md]"
+    },
+    {
+      "id": "h17",
+      "route": "kb",
+      "has_fact": true,
+      "ms": 5783,
+      "fallbacks": [],
+      "removed_links": [],
+      "links_left": [],
+      "answer": "Secondary carers get 4 weeks of parental leave at full pay, which can be taken in two blocks within the first six months. [leave-policy.md]"
+    },
+    {
+      "id": "h18",
+      "route": "kb",
+      "has_fact": true,
+      "ms": 6054,
+      "fallbacks": [],
+      "removed_links": [],
+      "links_left": [],
+      "answer": "You should submit expense claims by the 5th of the month to be paid on the 15th, according to the [expenses.md] document."
+    },
+    {
+      "id": "h19",
+      "route": "kb",
+      "has_fact": true,
+      "ms": 6026,
+      "fallbacks": [],
+      "removed_links": [],
+      "links_left": [],
+      "answer": "Collect a door fob and a locker key from the office coordinator on your first day. [onboarding-checklist.md]"
+    },
+    {
+      "id": "h20",
+      "route": "kb",
+      "has_fact": true,
+      "ms": 6357,
+      "fallbacks": [],
+      "removed_links": [],
+      "links_left": [],
+      "answer": "Backups are kept for 30 days, according to the order-system-runbook.md."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "kind": "web",
+  "set": "heldout",
+  "when": "2026-12-07T01:19:44",
+  "llm": "qwen2.5:7b-instruct",
+  "embed": "bge-m3",
+  "threshold": 0.55,
+  "summary": {
+    "queries": 10,
+    "answered_from_web": 9,
+    "got_results": 9,
+    "answers_with_a_link": 7,
+    "invented_links_removed": 1,
+    "invented_links_left": 0
+  },
+  "rows": [
+    {
+      "id": "h21",
+      "route": "web",
+      "results": 5,
+      "links_in_answer": 1,
+      "invented_links_removed": 0,
+      "invented_links_left": 0,
+      "fallbacks": [],
+      "ms": 3092,
+      "answer": "According to the most recent census data from 2023, the population of Karachi is estimated to be around 20.3 million [Census | Commissioner Office Karachi](https://commissionerkarachi.gos.pk/census)."
+    },
+    {
+      "id": "h22",
+      "route": "web",
+      "results": 5,
+      "links_in_answer": 0,
+      "invented_links_removed": 0,
+      "invented_links_left": 0,
+      "fallbacks": [],
+      "ms": 21489,
+      "answer": "The search results do not provide a clear answer to what the newest iPhone model is on sale right now. The results mention the iPhone 18 Pro Max at AT&T and Apple's latest iPhone models, but do not specify the newest model available for sale."
+    },
+    {
+      "id": "h23",
+      "route": "web",
+      "results": 5,
+      "links_in_answer": 0,
+      "invented_links_removed": 1,
+      "invented_links_left": 0,
+      "fallbacks": [],
+      "ms": 21603,
+      "answer": "Book your train journey to Lyon with Trainline. Just tap, scan and go. Get train tickets, live train times, Railcards and more in-app or at Trainline."
+    },
+    {
+      "id": "h24",
+      "route": "web",
+      "results": 5,
+      "links_in_answer": 1,
+      "invented_links_removed": 0,
+      "invented_links_left": 0,
+      "fallbacks": [],
+      "ms": 2784,
+      "answer": "The live Bitcoin price today is $43,865.71 USD, as of 20 hours ago on Binance. [BinanceBitcoin Price](https://www.binance.com/en/price/bitcoin)"
+    },
+    {
+      "id": "h25",
+      "route": "web",
+      "results": 5,
+      "links_in_answer": 1,
+      "invented_links_removed": 0,
+      "invented_links_left": 0,
+      "fallbacks": [],
+      "ms": 2610,
+      "answer": "The current CEO of Heidelberg is J\u00fcrgen Otto. [Heidelberg: change at the head of the group](https://www.printindustry.news/story/45784/heidelberg-change-at-the-head-of-the-group)"
+    },
+    {
+      "id": "h26",
+      "route": "web",
+      "results": 5,
+      "links_in_answer": 5,
+      "invented_links_removed": 0,
+      "invented_links_left": 0,
+      "fallbacks": [],
+      "ms": 13403,
+      "answer": "Here are some reviews of the Canon imagePROGRAF large-format printers:\n\n- The Canon imagePrograf TC-20M is a rare sub-$1,000 24-inch large-format printer with a built-in flatbed scanner. It can produce high-quality posters and banners, though its ink is pricey. [Canon imagePrograf TC-20M Review](https://www.pcmag.com/reviews/canon-imageprograf-tc-20m)\n\n- The Canon imagePROGRAF PRO-2600 is similar to the PRO-4600, but upsized to accommodate paper rolls up to 44 inches wide. It uses the same cartridge as the PRO-2600 and PRO-4600. [Canon imagePROGRAF PRO-2600 Review](https://www.digitalcameraworld.com/tech/printers/canon-imageprograf-pro-2600-review)\n\n- The Canon ImagePrograf Pro-1100 is the favorite A2+ / 17x25-inch large-format photo printer, picking up the baton from the previous Pro-1000. [Canon ImagePrograf Pro-1100 Review](https://www.digitalcameraworld.com/tech/printers/canon-imageprograf-pro-1100-review)\n\n- The Canon imagePROGRAF TC-21M is a large-format printer with a flatbed scanner, capable of scanning and copying. It is a 24-inch ink tank printer. [Canon imagePROGRAF TC-21M Review](https://www.techradar.com/pro/canon-imageprograf-tc-21m-wide-format-ink-tank-printer-review)\n\n- The Canon imagePROGRAF TM-500 is a 24\" large format printer with 5-color printing, media detection, and color calibration. [Canon imagePROGRAF TM-500 Review](https://www.youtube.com/watch?v=DDLouZRMPGw)"
+    },
+    {
+      "id": "h27",
+      "route": "web",
+      "results": 5,
+      "links_in_answer": 1,
+      "invented_links_removed": 0,
+      "invented_links_left": 0,
+      "fallbacks": [],
+      "ms": 6038,
+      "answer": "The sun sets at 15:52 in London today. [London, England Sunrise & Sunset Today](https://sunrise-sunset.org/gb/london)"
+    },
+    {
+      "id": "h28",
+      "route": "none",
+      "results": 0,
+      "links_in_answer": 0,
+      "invented_links_removed": 0,
+      "invented_links_left": 0,
+      "fallbacks": [
+        "web_unavailable"
+      ],
+      "ms": 19628,
+      "answer": "I couldn't find that. It is not in the knowledge base, and web search is not available right now."
+    },
+    {
+      "id": "h29",
+      "route": "web",
+      "results": 5,
+      "links_in_answer": 1,
+      "invented_links_removed": 0,
+      "invented_links_left": 0,
+      "fallbacks": [],
+      "ms": 2897,
+      "answer": "The latest release of ChromaDB on PyPI is version 1.5.9, released on May 5, 2026. [chromadb \u00b7 PyPI](https://pypi.org/project/chromadb/)"
+    },
+    {
+      "id": "h30",
+      "route": "web",
+      "results": 5,
+      "links_in_answer": 1,
+      "invented_links_removed": 0,
+      "invented_links_left": 0,
+      "fallbacks": [],
+      "ms": 5777,
+      "answer": "The contact page for WL Coller Ltd. Paper Merchants is available at [WL Coller Ltd. Paper Merchants](https://wlcoller.co.uk/contact/)."
+    }
+  ]
+}

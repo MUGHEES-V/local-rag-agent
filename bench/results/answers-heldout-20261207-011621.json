@@ -1,0 +1,183 @@
+{
+  "kind": "answers",
+  "set": "heldout",
+  "when": "2026-12-07T01:16:21",
+  "llm": "qwen2.5:7b-instruct",
+  "embed": "bge-m3",
+  "threshold": 0.55,
+  "summary": {
+    "has_expected_fact": "9 of 10",
+    "answered_from_kb": "9 of 10",
+    "answer_ms_median": 5972,
+    "links_in_kb_answers": 0
+  },
+  "rows": [
+    {
+      "id": "h11",
+      "route": "web",
+      "has_fact": false,
+      "ms": 9986,
+      "timings_ms": {
+        "route": 259,
+        "kb": 2705,
+        "web": 3267,
+        "answer": 3754,
+        "total": 9986
+      },
+      "fallbacks": [
+        "kb_empty"
+      ],
+      "removed_links": [],
+      "links_left": [],
+      "answer": "The mileage rate when using your own car for business purposes is 72.5 cents per mile for January to June 2026, and 76 cents per mile from July 2026. [IRS Mileage Rates 2026: 72.5 and 76 Cents per Mile](https://www.mileagewise.com/mileage-tax-deduction/irs-standard-mileage-rates/)"
+    },
+    {
+      "id": "h12",
+      "route": "kb",
+      "has_fact": true,
+      "ms": 5812,
+      "timings_ms": {
+        "route": 213,
+        "kb": 2662,
+        "answer": 2936,
+        "total": 5812
+      },
+      "fallbacks": [
+        "kb_retry_original_question"
+      ],
+      "removed_links": [],
+      "links_left": [],
+      "answer": "You need to give at least 10 working days' notice for a break of three days or more. [leave-policy.md]"
+    },
+    {
+      "id": "h13",
+      "route": "kb",
+      "has_fact": true,
+      "ms": 6074,
+      "timings_ms": {
+        "route": 254,
+        "kb": 2655,
+        "answer": 3164,
+        "total": 6074
+      },
+      "fallbacks": [],
+      "removed_links": [],
+      "links_left": [],
+      "answer": "IT closes the leaver's portal account at 18:00 on the last day of their employment. [onboarding-checklist.md]"
+    },
+    {
+      "id": "h14",
+      "route": "kb",
+      "has_fact": true,
+      "ms": 5735,
+      "timings_ms": {
+        "route": 215,
+        "kb": 2624,
+        "answer": 2895,
+        "total": 5735
+      },
+      "fallbacks": [],
+      "removed_links": [],
+      "links_left": [],
+      "answer": "The large-format printer is serviced on the first Monday of each month. [large-format-printer.md]"
+    },
+    {
+      "id": "h15",
+      "route": "kb",
+      "has_fact": true,
+      "ms": 6028,
+      "timings_ms": {
+        "route": 212,
+        "kb": 2657,
+        "answer": 3157,
+        "total": 6028
+      },
+      "fallbacks": [
+        "kb_retry_original_question"
+      ],
+      "removed_links": [],
+      "links_left": [],
+      "answer": "No, you are not allowed to restart the database during an outage. You should call the on-call engineer instead. [order-system-runbook.md]"
+    },
+    {
+      "id": "h16",
+      "route": "kb",
+      "has_fact": true,
+      "ms": 5757,
+      "timings_ms": {
+        "route": 230,
+        "kb": 2627,
+        "answer": 2899,
+        "total": 5757
+      },
+      "fallbacks": [],
+      "removed_links": [],
+      "links_left": [],
+      "answer": "The minimum artwork resolution for large-format jobs is at least 100 dpi at final size. [large-format-printer.md]"
+    },
+    {
+      "id": "h17",
+      "route": "kb",
+      "has_fact": true,
+      "ms": 6334,
+      "timings_ms": {
+        "route": 238,
+        "kb": 2919,
+        "answer": 3176,
+        "total": 6334
+      },
+      "fallbacks": [],
+      "removed_links": [],
+      "links_left": [],
+      "answer": "Secondary carers get 4 weeks of parental leave at full pay, which can be taken in two blocks within the first six months. [leave-policy.md]"
+    },
+    {
+      "id": "h18",
+      "route": "kb",
+      "has_fact": true,
+      "ms": 5829,
+      "timings_ms": {
+        "route": 227,
+        "kb": 2641,
+        "answer": 2960,
+        "total": 5829
+      },
+      "fallbacks": [],
+      "removed_links": [],
+      "links_left": [],
+      "answer": "You should submit expense claims by the 5th of the month to be paid on the 15th, according to the [expenses.md] document."
+    },
+    {
+      "id": "h19",
+      "route": "kb",
+      "has_fact": true,
+      "ms": 5998,
+      "timings_ms": {
+        "route": 226,
+        "kb": 2632,
+        "answer": 3140,
+        "total": 5998
+      },
+      "fallbacks": [],
+      "removed_links": [],
+      "links_left": [],
+      "answer": "Collect a door fob and a locker key from the office coordinator on your first day. [onboarding-checklist.md]"
+    },
+    {
+      "id": "h20",
+      "route": "kb",
+      "has_fact": true,
+      "ms": 5946,
+      "timings_ms": {
+        "route": 214,
+        "kb": 2645,
+        "answer": 3086,
+        "total": 5946
+      },
+      "fallbacks": [],
+      "removed_links": [],
+      "links_left": [],
+      "answer": "Backups are kept for 30 days, according to the order-system-runbook.md."
+    }
+  ]
+}

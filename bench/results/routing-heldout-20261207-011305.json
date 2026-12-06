@@ -1,0 +1,264 @@
+{
+  "kind": "routing",
+  "set": "heldout",
+  "when": "2026-12-07T01:13:05",
+  "llm": "qwen2.5:7b-instruct",
+  "embed": "bge-m3",
+  "threshold": 0.55,
+  "summary": {
+    "correct": 29,
+    "total": 30,
+    "per_class": {
+      "direct": "10 of 10",
+      "kb": "9 of 10",
+      "web": "10 of 10"
+    },
+    "modes": {
+      "tools": 30
+    },
+    "direct_reply_ms_median": 146,
+    "direct_reply_ms_max": 244
+  },
+  "rows": [
+    {
+      "id": "h01",
+      "expected": "direct",
+      "got": "direct",
+      "mode": "tools",
+      "ms": 114,
+      "q": "Good morning!"
+    },
+    {
+      "id": "h02",
+      "expected": "direct",
+      "got": "direct",
+      "mode": "tools",
+      "ms": 152,
+      "q": "What's your name?"
+    },
+    {
+      "id": "h03",
+      "expected": "direct",
+      "got": "direct",
+      "mode": "tools",
+      "ms": 244,
+      "q": "Fix the grammar: \"me and him goes to the press floor yesterday\""
+    },
+    {
+      "id": "h04",
+      "expected": "direct",
+      "got": "direct",
+      "mode": "tools",
+      "ms": 139,
+      "q": "What is 15% of 240?"
+    },
+    {
+      "id": "h05",
+      "expected": "direct",
+      "got": "direct",
+      "mode": "tools",
+      "ms": 141,
+      "q": "Write a short thank-you note to a colleague who covered my shift."
+    },
+    {
+      "id": "h06",
+      "expected": "direct",
+      "got": "direct",
+      "mode": "tools",
+      "ms": 194,
+      "q": "Turn this into bullet points: \"We need more vinyl, the cutter blade is dull, and bay 3 needs cleaning.\""
+    },
+    {
+      "id": "h07",
+      "expected": "direct",
+      "got": "direct",
+      "mode": "tools",
+      "ms": 153,
+      "q": "What is the difference between a list and a tuple in Python?"
+    },
+    {
+      "id": "h08",
+      "expected": "direct",
+      "got": "direct",
+      "mode": "tools",
+      "ms": 116,
+      "q": "Can you help me with something?"
+    },
+    {
+      "id": "h09",
+      "expected": "direct",
+      "got": "direct",
+      "mode": "tools",
+      "ms": 177,
+      "q": "Suggest a subject line for an email about a delayed delivery."
+    },
+    {
+      "id": "h10",
+      "expected": "direct",
+      "got": "direct",
+      "mode": "tools",
+      "ms": 128,
+      "q": "Convert 2.5 hours into minutes."
+    },
+    {
+      "id": "h11",
+      "expected": "kb",
+      "got": "kb",
+      "mode": "tools",
+      "ms": 266,
+      "q": "What is our mileage rate when I use my own car?"
+    },
+    {
+      "id": "h12",
+      "expected": "kb",
+      "got": "kb",
+      "mode": "tools",
+      "ms": 232,
+      "q": "How much notice do I have to give for a week of holiday?"
+    },
+    {
+      "id": "h13",
+      "expected": "kb",
+      "got": "kb",
+      "mode": "tools",
+      "ms": 280,
+      "q": "When does IT close a leaver's portal account?"
+    },
+    {
+      "id": "h14",
+      "expected": "kb",
+      "got": "kb",
+      "mode": "tools",
+      "ms": 251,
+      "q": "How often is the large-format printer serviced?"
+    },
+    {
+      "id": "h15",
+      "expected": "kb",
+      "got": "kb",
+      "mode": "tools",
+      "ms": 248,
+      "q": "Am I allowed to restart the database during an outage?"
+    },
+    {
+      "id": "h16",
+      "expected": "kb",
+      "got": "kb",
+      "mode": "tools",
+      "ms": 266,
+      "q": "What is the minimum artwork resolution for large-format jobs?"
+    },
+    {
+      "id": "h17",
+      "expected": "kb",
+      "got": "kb",
+      "mode": "tools",
+      "ms": 239,
+      "q": "How long is parental leave for a secondary carer?"
+    },
+    {
+      "id": "h18",
+      "expected": "kb",
+      "got": "direct",
+      "mode": "tools",
+      "ms": 241,
+      "q": "By which date do I submit expense claims to be paid on the 15th?"
+    },
+    {
+      "id": "h19",
+      "expected": "kb",
+      "got": "kb",
+      "mode": "tools",
+      "ms": 234,
+      "q": "What do I collect from the office coordinator on my first day?"
+    },
+    {
+      "id": "h20",
+      "expected": "kb",
+      "got": "kb",
+      "mode": "tools",
+      "ms": 227,
+      "q": "How long are order system backups kept?"
+    },
+    {
+      "id": "h21",
+      "expected": "web",
+      "got": "web",
+      "mode": "tools",
+      "ms": 223,
+      "q": "What is the population of Karachi according to the most recent census?"
+    },
+    {
+      "id": "h22",
+      "expected": "web",
+      "got": "web",
+      "mode": "tools",
+      "ms": 220,
+      "q": "What is the newest iPhone model on sale right now?"
+    },
+    {
+      "id": "h23",
+      "expected": "web",
+      "got": "web",
+      "mode": "tools",
+      "ms": 246,
+      "q": "Find a train from Paris to Lyon tomorrow morning with a booking link."
+    },
+    {
+      "id": "h24",
+      "expected": "web",
+      "got": "web",
+      "mode": "tools",
+      "ms": 197,
+      "q": "What is Bitcoin trading at today?"
+    },
+    {
+      "id": "h25",
+      "expected": "web",
+      "got": "web",
+      "mode": "tools",
+      "ms": 239,
+      "q": "Who is the current CEO of Heidelberg, the printing press maker?"
+    },
+    {
+      "id": "h26",
+      "expected": "web",
+      "got": "web",
+      "mode": "tools",
+      "ms": 247,
+      "q": "Find reviews of the Canon imagePROGRAF large-format printers."
+    },
+    {
+      "id": "h27",
+      "expected": "web",
+      "got": "web",
+      "mode": "tools",
+      "ms": 202,
+      "q": "What time does the sun set in London today?"
+    },
+    {
+      "id": "h28",
+      "expected": "web",
+      "got": "web",
+      "mode": "tools",
+      "ms": 216,
+      "q": "Which films are showing in cinemas this weekend?"
+    },
+    {
+      "id": "h29",
+      "expected": "web",
+      "got": "web",
+      "mode": "tools",
+      "ms": 241,
+      "q": "What is the latest release of ChromaDB on PyPI?"
+    },
+    {
+      "id": "h30",
+      "expected": "web",
+      "got": "web",
+      "mode": "tools",
+      "ms": 216,
+      "q": "Find the contact page of a paper supplier in Manchester."
+    }
+  ]
+}
